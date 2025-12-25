@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<title>Medium Clone</title>
+
+<style>
+/* RESET-ish */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar-custom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid black;
+}
+
+.nav-links a {
+  margin-left: 1rem;
+  color: black;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 4rem 2rem;
+}
+
+.hero-text h1 {
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  line-height: 1.1;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  margin-top: 1rem;
+}
+
+.hero-actions {
+  margin-top: 2rem;
+}
+
+.hero-actions button {
+  padding: 0.8rem 2rem;
+  border-radius: 999px;
+  border: none;
+  background: black;
+  color: white;
+}
+
+/* IMAGE */
+.hero-image img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 50%;
+}
+
+/* FOOTER */
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 2rem;
+  border-top: 1px solid black;
+}
+
+.footer a {
+  text-decoration: none;
+  color: black;
+  font-size: 0.9rem;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-image {
+    margin-top: 2rem;
+  }
+
+  .nav-links {
+    display: none; /* simple mobile behavior */
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar-custom">
+  <h2>medium</h2>
+  <nav class="nav-links">
+    <a href="#">Our story</a>
+    <a href="#">Membership</a>
+    <a href="#">Write</a>
+    <a href="#">Sign in</a>
+    <button class="btn btn-dark btn-sm rounded-pill ms-3">Get started</button>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>Human stories & ideas</h1>
+    <p>A place to read, write, and deepen your understanding.</p>
+
+    <div class="hero-actions">
+      <button>Start reading</button>
+    </div>
+  </div>
+
+  <div class="hero-image">
+    <img src="https://www.bing.com/th/id/OIP.2czXxoc2S1LX3aZ0rfjD2QHaEo?w=230&h=211&c=8&rs=1&qlt=90" alt="">
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <a href="#">Help</a>
+  <a href="#">Status</a>
+  <a href="#">About</a>
+  <a href="#">Careers</a>
+  <a href="#">Privacy</a>
+  <a href="#">Terms</a>
+</footer>
+
+</body>
+</html>
